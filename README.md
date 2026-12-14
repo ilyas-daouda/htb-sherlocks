@@ -7,6 +7,7 @@ MITRE ATT&CK mapping, indicators of compromise and recommendations.
 | Sherlock | Difficulty | Topic | Write-up |
 |---|---|---|---|
 | Brutus | Very Easy | Linux – SSH brute force, `auth.log` & `wtmp` analysis | [Read](Brutus/README.md) |
+| SSHole | Very Easy | Linux – OpenSSH auth bypass (CVE-2026-123158), shell history analysis | [Read](SSHole/README.md) |
 
 ---
 
